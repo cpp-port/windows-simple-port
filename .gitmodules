@@ -1,0 +1,8 @@
+[submodule "base"]
+	path = base
+	url = ../windows-simple-port-base
+	branch = main
+[submodule "common"]
+	path = common
+	url = ../simple-port-common
+	branch = main
